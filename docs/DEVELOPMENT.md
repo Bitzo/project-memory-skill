@@ -20,7 +20,7 @@ ruby -e 'require "yaml"; text=File.read(ARGV[0]); front=text.match(/\A---\n(.*?)
 rg -n 'TODO|YOUR_NAME' .
 ```
 
-The `YOUR_NAME` placeholder is intentionally allowed only in the README clone example until the GitHub owner is known.
+The repository should not contain unresolved `TODO` or `YOUR_NAME` publication placeholders.
 
 ## Release
 

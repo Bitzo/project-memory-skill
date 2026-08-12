@@ -39,7 +39,7 @@ docs/DECISIONS.md
 将 Skill 目录复制到个人 Codex Skills 目录：
 
 ```bash
-git clone https://github.com/YOUR_NAME/project-memory.git
+git clone https://github.com/Bitzo/project-memory-skill.git
 cp -R project-memory/skills/project-memory-workflow ~/.codex/skills/
 ```
 
